@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Improving the Quality of Democracy: Separating Initial Legitimacy from Final Legitimacy</title>
+    <meta name="description" content="The people's vote is authorization to assume office, not permanent approval of performance. A proposal for separating Initial Legitimacy from Final Legitimacy through direct public evaluation." />
+    <meta property="og:title" content="Improving the Quality of Democracy: Separating Initial Legitimacy from Final Legitimacy" />
+    <meta property="og:description" content="The people's vote is authorization to assume office, not permanent approval of performance." />
+    <meta property="og:type" content="article" />
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-main: #212529;
+            --text-muted: #5c636a;
+            --accent: #0d6efd;
+            --accent-soft: #e7f1ff;
+            --border-color: #e9ecef;
+            --quote-bg: #f1f5f9;
+            --max-width: 780px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            font-size: 17px;
+            -webkit-font-smoothing: antialiased;
+            padding: 2rem 1rem 4rem;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 3rem 2.75rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        }
+
+        header.article-header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 2rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .kicker {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: var(--accent-soft);
+            padding: 0.25rem 0.65rem;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.05rem;
+            line-height: 1.3;
+            font-weight: 800;
+            color: #111827;
+            margin-bottom: 0.9rem;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+            font-weight: 400;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #111827;
+            margin-top: 2.4rem;
+            margin-bottom: 0.9rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid var(--border-color);
+            letter-spacing: -0.01em;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            color: var(--text-main);
+        }
+
+        strong {
+            color: #111827;
+            font-weight: 650;
+        }
+
+        ul {
+            margin: 0.75rem 0 1.4rem 1.4rem;
+        }
+
+        li {
+            margin-bottom: 0.55rem;
+            padding-left: 0.25rem;
+        }
+
+        .callout {
+            background-color: var(--quote-bg);
+            border-left: 4px solid var(--accent);
+            padding: 1.1rem 1.35rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        .definition-box {
+            background-color: #fafafa;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.15rem 1.35rem;
+            margin: 1.25rem 0;
+        }
+
+            .definition-box p:last-child {
+                margin-bottom: 0;
+            }
+
+        .objection-card {
+            background-color: #fafafa;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.25rem 1.4rem;
+            margin-bottom: 1.1rem;
+        }
+
+            .objection-card h3 {
+                font-size: 1.05rem;
+                font-weight: 700;
+                color: #111827;
+                margin-bottom: 0.5rem;
+            }
+
+            .objection-card p {
+                margin-bottom: 0;
+                font-size: 0.98rem;
+                color: #334155;
+            }
+
+        .closing-statement {
+            text-align: center;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #111827;
+            background: var(--accent-soft);
+            border: 1px solid #cfe2ff;
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        footer.article-footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .author-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+            text-align: center;
+        }
+
+        .author-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid var(--border-color);
+        }
+
+        .author-line {
+            margin: 0;
+            font-size: 0.92rem;
+            color: var(--text-main);
+        }
+
+            .author-line a {
+                color: var(--accent);
+                text-decoration: none;
+                font-weight: 600;
+            }
+
+                .author-line a:hover {
+                    text-decoration: underline;
+                }
+
+        .footer-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .tag {
+            background: #f1f5f9;
+            color: #475569;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem 0.6rem 2.5rem;
+                font-size: 16px;
+            }
+
+            .container {
+                padding: 1.75rem 1.35rem;
+                border-radius: 8px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            .subtitle {
+                font-size: 1.05rem;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <article class="container">
+        <header class="article-header">
+            <span class="kicker">Political Philosophy &amp; Governance</span>
+            <h1>Improving the Quality of Democracy: Separating Initial Legitimacy from Final Legitimacy Through Direct Public Evaluation</h1>
+            <p class="subtitle">The people’s vote is authorization to assume office, not permanent approval of performance.</p>
+        </header>
+
+        <section>
+            <h2>1. The Problem: Are Existing Political Structures Accountable for This Type of Performance?</h2>
+            <p>An elected official may provide extensive services and resources to powerful, sensitive, and influential sectors of a country, particularly because these sectors have the ability to influence public opinion and may also have oversight responsibilities regarding that official's performance. As a result, these influential sectors may change their attitudes and approach toward the official, while the official fails to fulfill their duties and commitments to the general public and instead uses public resources for personal benefit or in favor of particular groups.</p>
+            <p>The important question is:</p>
+            <div class="callout">
+                Do current democratic systems and existing political structures have an adequate mechanism to hold officials accountable for this type of conduct?
+            </div>
+            <p>One potential problem is that an official may create a positive image of their performance by providing extensive services to specific influential sectors, while failing to fulfill their commitments and promises to the general public. Under such circumstances, positive performance in certain sectors should not be allowed to conceal failures toward the public as a whole.</p>
+        </section>
+
+        <section>
+            <h2>2. The Main Proposal: Separating Initial Legitimacy from Final Legitimacy</h2>
+            <p>If we divide the legitimacy of an elected official into two components, we can establish a more complete accountability mechanism:</p>
+            <div class="definition-box">
+                <p><strong>Initial Legitimacy:</strong> The legitimacy an individual receives at the beginning of their term through the people's votes and the trust they place in that individual.</p>
+                <p><strong>Final Legitimacy:</strong> The evaluation given by the people at the end of the official's term, based on the extent to which the official has fulfilled their duties, delivered on their promises, and provided the services that people were entitled to receive.</p>
+            </div>
+            <p>In other words, the people's vote at the beginning of a term grants an individual the authority to assume office. However, that vote should not be interpreted as automatic approval of the official's performance throughout the entire term.</p>
+            <p>This distinction can help prevent situations in which an official gains the support of specific influential sectors while avoiding accountability to the general public.</p>
+        </section>
+
+        <section>
+            <h2>3. What Is the Proposed Mechanism?</h2>
+            <p>My proposal is very simple:</p>
+            <p>At the end of each term of office, people should give the elected official a score based on the extent to which that official has fulfilled their duties and delivered on their promises to them.</p>
+            <p>This evaluation could use a broad numerical scale, for example, from zero to one hundred. The score should be determined directly by the people, and the result should be officially, transparently, and publicly recorded in the official's performance record.</p>
+            <p>However, there is one extremely important principle that must be clearly defined: <strong>What exactly should people be evaluating?</strong></p>
+        </section>
+
+        <section>
+            <h2>4. The Fundamental Principle of Evaluation: Every Citizen Evaluates the Official's Performance in Relation to Themselves</h2>
+            <p>Every citizen should evaluate the extent to which the elected official has fulfilled their duties and promises toward that particular citizen, not the official's performance toward other individuals, specific groups, or other organizations.</p>
+            <p>Simply put, each person should evaluate the official based on the services, commitments, and promises that they themselves were supposed to receive.</p>
+            <ul>
+                <li>If they have received all the services and commitments they were entitled to expect, they give a score of 100.</li>
+                <li>If only some of them have been fulfilled, they assign a score proportional to the extent of fulfillment.</li>
+                <li>If the commitments made toward them have not been fulfilled, their evaluation should reflect that failure.</li>
+            </ul>
+            <div class="callout">
+                Services that I have not received should not be counted as services received by me simply because they have been provided to someone else.
+            </div>
+            <p>This principle is extremely important because public messaging may create the impression that all citizens have benefited from an official's performance through unverifiable statistics or by highlighting extensive services provided to specific sectors.</p>
+            <p>However, an individual citizen's actual experience may be completely different. An official may have provided extensive services to certain groups, while a particular citizen may have received none of the commitments or promised services that they personally expected.</p>
+            <p>In such circumstances, that citizen should not change their evaluation under the influence of overall statistics or services received by others. The objective is to enable every individual to directly reflect their actual personal experience in the official's public performance record.</p>
+            <p>In this way, services provided to different sectors of society cannot replace the direct evaluations of individuals who have not received those services.</p>
+        </section>
+
+        <section>
+            <h2>5. Why Is Direct Public Evaluation Important?</h2>
+            <p>People are the ultimate recipients of the services and promises made by public officials. Expert assessments, oversight reports, and statistical reports can provide valuable information. However, they cannot replace people's direct opinions about their own experiences and the outcomes they have personally received in their lives.</p>
+            <p>People are not expected to prepare technical reports or examine every individual project in order to give a score. The purpose is to provide a general and direct evaluation of an official's performance, specifically the extent to which that official has fulfilled their duties and promises toward each individual.</p>
+            <p>People may make mistakes in their evaluations or may not have complete information. However, this possibility should not deprive them of their right to evaluate directly. If people are considered qualified to delegate authority, they should also be considered qualified to evaluate the results of that delegated authority.</p>
+        </section>
+
+        <section>
+            <h2>6. Why Is Simply Not Re-Electing an Official Not Enough?</h2>
+            <p>People may choose not to vote for an official in the next election. However, this alone does not establish how that official actually performed during the previous term.</p>
+            <p>Furthermore, positive performance in specific sectors may conceal failures to fulfill responsibilities toward the general public. Therefore, the public's evaluation of the previous term should be independently and publicly recorded, allowing people to review the official's previous performance record before deciding whether to place their trust in that individual again.</p>
+        </section>
+
+        <section>
+            <h2>7. Why Should This Mechanism Be Simple?</h2>
+            <p>The purpose of this proposal is not to create a complicated expert-based or oversight process. The objective is to provide people with the opportunity to evaluate officials directly.</p>
+            <p>This score is not intended to replace all forms of professional assessment. Its purpose is to transparently record the people's direct evaluations.</p>
+        </section>
+
+        <section>
+            <h2>8. Expected Outcomes</h2>
+            <p>Implementing this proposal could:</p>
+            <ul>
+                <li>Give people direct access to evaluations of public officials' performance.</li>
+                <li>Make the distinction between services provided to specific sectors and commitments fulfilled toward the general public more visible.</li>
+                <li>Prevent services provided to specific groups from being presented as services received by the entire population.</li>
+                <li>Publicly record each official's performance record at the end of their term.</li>
+                <li>Allow people to review an official's previous performance before deciding whether to trust them again.</li>
+                <li>Reduce the possibility of distorting or presenting a one-sided interpretation of public satisfaction.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>9. Initial Implementation</h2>
+            <p>In its initial form, it would be sufficient to provide people with the opportunity to submit a score from zero to one hundred at the end of each official's term, with the results officially and publicly published.</p>
+            <p>Each citizen would evaluate the official based on the extent to which their duties and promises toward that particular citizen had been fulfilled.</p>
+            <p>To ensure that minority dissatisfaction is not hidden behind a single overall figure, the published record should include not only the <strong>average score</strong> but also the <strong>score distribution</strong> (for example, the percentage of citizens assigning very low versus very high scores).</p>
+            <p>At this stage, the focus is on transparency and recording the people's evaluations, rather than introducing penalties or complicated mechanisms.</p>
+        </section>
+
+        <section>
+            <h2>10. Addressing Potential Objections</h2>
+            <p>Several natural questions arise when considering a direct public evaluation system:</p>
+
+            <div class="objection-card">
+                <h3>Could this discourage officials from making necessary but difficult decisions?</h3>
+                <p>Difficult policy decisions are often necessary in the public interest, yet officials frequently fail to explain them transparently before acting, which erodes public trust. A final legitimacy score creates a healthy incentive for officials to thoroughly inform and persuade the public <em>before</em> implementing tough reforms. Moreover, genuine public dialogue prior to major decisions can even allow citizens to contribute better, less costly alternatives. In exceptional emergencies where immediate action leaves no time for prolonged persuasion, independent expert reports can simply be presented alongside the public score.</p>
+            </div>
+
+            <div class="objection-card">
+                <h3>What if an official serves only the majority while neglecting a large minority?</h3>
+                <p>Even if a majority of citizens (for example, 51%) receive satisfactory services and assign high scores, publishing the <strong>distribution</strong> of scores makes it immediately visible that a substantial portion of the population (the remaining 49%) did not receive the services they expected. Rather than hiding inequality behind an acceptable average, this mechanism exposes it permanently in the official's public record.</p>
+            </div>
+
+            <div class="objection-card">
+                <h3>Can media influence and propaganda still affect the evaluation?</h3>
+                <p>Media influence and public messaging are inherent characteristics of all democratic systems; no electoral or evaluative mechanism is completely immune to them. However, anchoring the evaluation explicitly in <em>personal lived experience</em> ("Did <em>I</em> receive what was promised to <em>me</em>?") narrows the gap between media narratives and actual outcomes, making it harder for broad propaganda to override what citizens directly experience in their daily lives.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>11. Conclusion</h2>
+            <p>In a democratic system, people initially place their trust in an elected official and delegate the authority to manage public affairs to that individual. However, this initial trust should not mean <strong>permanent approval of that official's performance</strong>.</p>
+            <p><strong>Initial legitimacy is established through the people's vote; final legitimacy should be measured through the people's evaluation of the official's performance at the end of their term.</strong></p>
+            <p>Every citizen should be able to express how much of an elected official's duties and promises toward them have actually been fulfilled, without having their personal experience replaced by services provided to others. The purpose is not to make decisions on behalf of the people; it is to make their evaluations transparent so that they can make informed decisions for themselves.</p>
+            <div class="closing-statement">
+                The people's vote is authorization to assume office, not the end of accountability.
+            </div>
+        </section>
+
+        <footer class="article-footer">
+            <div class="author-box">
+                <img src="../Images/ProfilePhoto.png" alt="Mohammad Hossein Khonakdari" class="author-avatar" />
+                <p class="author-line">Author: <strong>Mohammad Hossein Khonakdari</strong> (محمد حسین خنک داری) — <a href="../index.html">Profile</a></p>
+            </div>
+            <div class="footer-meta">
+                <div class="tags">
+                    <span class="tag">Democracy</span>
+                    <span class="tag">Politics</span>
+                    <span class="tag">Governance</span>
+                    <span class="tag">Public Policy</span>
+                    <span class="tag">Accountability</span>
+                </div>
+            </div>
+        </footer>
+    </article>
+</body>
+</html>
