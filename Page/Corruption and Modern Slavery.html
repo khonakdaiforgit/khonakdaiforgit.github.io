@@ -32,6 +32,30 @@
             background: #fff;
         }
 
+        .author-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .author-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid var(--border-color);
+        }
+
+        .author-line {
+            margin: 0;
+            font-size: 0.92rem;
+            color: var(--text-main);
+        }
+
         h1 {
             font-size: 27px;
             font-weight: 800;
@@ -216,7 +240,7 @@
 
     <div class="container">
 
-        <h1>فساد و حاکمیت برده‌داری مدرن</h1>
+        <h1 style="text-align:center" >فساد و حاکمیت برده‌داری مدرن</h1>
 
         <p class="intro">
             هر محصولی که به صورت عمومی در دنیا فروخته می‌شود معمولاً یک قیمت ثابت جهانی دارد و
@@ -337,11 +361,13 @@
             <strong>به بردگی گرفته‌شدگان</strong> تقسیم می‌شود.
         </p>
 
-        <div class="footer">
-            پایان مقاله
-        </div>
 
     </div>
 
+    <div class="author-box">
+
+        <img src="../Images/ProfilePhoto.png" alt="Mohammad Hossein Khonakdari" class="author-avatar" />
+        <p class="author-line">Author: <strong>Mohammad Hossein Khonakdari</strong> <a href="../index.html">Profile</a></p>
+    </div>
 </body>
 </html>
